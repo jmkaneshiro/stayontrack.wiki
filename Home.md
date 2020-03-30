@@ -1,4 +1,4 @@
-Welcome to the stayontrack wiki!
+Welcome to the StayOnTrack wiki!
 
 # StayOnTrack Design Documents
 [StayOnTrack Live]()
