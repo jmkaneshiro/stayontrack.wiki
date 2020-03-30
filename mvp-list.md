@@ -6,6 +6,7 @@ StayOnTrack, a Pivotal Tracker clone, is an easy to learn, infinitely customizab
 ### 2. Projects/Project Page (2 days)
 + Users can create a project
 + Users can adjust the project details including title, description, and sprint velocity preferences
++ Users can view the Backlog, Icebox, and Done buckets of their projects
 
 ### 3. Stories (3 days)
 + Users can write features, bugs, and release tags
