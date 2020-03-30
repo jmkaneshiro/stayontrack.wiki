@@ -1,7 +1,7 @@
 Welcome to the stayontrack wiki!
 
-# Stay On Track Design Documents
-[Stay On Track Live]()
+# StayOnTrack Design Documents
+[StayOnTrack Live]()
 * [MVP List](mvp-list)
 * [Schema](schema)
 * [Sample State](sample-state)
