@@ -24,13 +24,6 @@
 |`created_at`       | datetime   | not null                  |
 |`updated_at`       | datetime   | not null                  |
 
-## `users_projects`
-|column name       |data type   |details                    |
-|:-----------------|:----------:|:--------------------------|
-|`id`              | integer    | not null, primary key     |
-|`member_id`       | integer    | not null                  |
-|`project_id`      | integer    | not null                  |
-
 ## `stories`
 |column name         |data type   |details                    |
 |:-------------------|:----------:|:--------------------------|
@@ -52,16 +45,23 @@
 |`id`                | integer    | not null, primary key     |
 |`name`              | string     | not null, unique          |
 
-## `stories_labels`
-|column name         |data type   |details                    |
-|:-------------------|:----------:|:--------------------------|
-|`id`                | integer    | not null, primary key     |
-|`label_id`          | integer    | not null                  |
-|`story_id`          | integer    | not null                  |
+## `users_projects`
+|column name       |data type   |details                    |
+|:-----------------|:----------:|:--------------------------|
+|`id`              | integer    | not null, primary key     |
+|`member_id`       | integer    | not null                  |
+|`project_id`      | integer    | not null                  |
 
 ## `stories_users`
 |column name         |data type   |details                    |
 |:-------------------|:----------:|:--------------------------|
 |`id`                | integer    | not null, primary key     |
 |`member_id`         | integer    | not null                  |
+|`story_id`          | integer    | not null                  |
+
+## `stories_labels`
+|column name         |data type   |details                    |
+|:-------------------|:----------:|:--------------------------|
+|`id`                | integer    | not null, primary key     |
+|`label_id`          | integer    | not null                  |
 |`story_id`          | integer    | not null                  |
