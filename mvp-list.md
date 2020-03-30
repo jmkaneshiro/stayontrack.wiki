@@ -1,5 +1,5 @@
 # MVP List
-Stay On Track, a Pivotal Tracker clone, is an easy to learn, infinitely customizable, Agile project management tool that helps development teams to plan, manage, monitor, and improvise throughout the SDLC. 
+StayOnTrack, a Pivotal Tracker clone, is an easy to learn, infinitely customizable, Agile project management tool that helps development teams to plan, manage, monitor, and improvise throughout the SDLC. 
 
 ### 1. Hosting on Heroku
 
