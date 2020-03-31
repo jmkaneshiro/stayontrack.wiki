@@ -5,6 +5,7 @@
 |:-----------------|:----------:|:--------------------------|
 |`id`              | integer    | not null, primary key     |
 |`username`        | string     | not null, indexed, unique |
+|`email`           | string     | not null, indexed, unique |
 |`firstname`       | string     | not null                  |
 |`lastname`        | string     | not null                  |
 |`password_digest` | string     | not null                  |
@@ -20,7 +21,7 @@
 |`description`      | string     |                           |
 |`project_owner_id` | integer    | not null                  |
 |`initial_velocity` | integer    | not null                  |
-|`velocity_strategy`| string     | not null                  |
+|`velocity_strategy`| integer    | not null                  |
 |`created_at`       | datetime   | not null                  |
 |`updated_at`       | datetime   | not null                  |
 
@@ -56,7 +57,7 @@
 |column name         |data type   |details                    |
 |:-------------------|:----------:|:--------------------------|
 |`id`                | integer    | not null, primary key     |
-|`member_id`         | integer    | not null                  |
+|`follower_id`       | integer    | not null                  |
 |`story_id`          | integer    | not null                  |
 
 ## `stories_labels`
