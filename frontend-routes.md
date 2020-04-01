@@ -24,4 +24,4 @@ The following routes, defined in `App`, will render main components inside the `
         + `projects/:project_id/stories/:id/edit`
             + `StoryForm`
 
-*Note:* Backlog and Icebox components should have identical structure as CurrentIteration.
+**Note:** Backlog and Icebox components should have identical structure as CurrentIteration.
