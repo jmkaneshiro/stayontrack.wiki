@@ -7,7 +7,11 @@
                 username: 'theflash',
                 email: 'theflash@mailinator.com',
                 firstname: 'usain',
-                lastname: 'bolt'
+                lastname: 'bolt',
+                projects_owned: [3, 11, 12],
+                stories_requested: [7, 10, 14],
+                stories_owned: [6, 7, 11],
+                stories_followed: [4, 6, 15]
             }
         },
         projects: {
@@ -17,14 +21,16 @@
                 description: 'Has a timer and list of recent times',
                 project_owner_id: 12,
                 initial_velocity: 10,
-                velocity_strategy: 0
+                velocity_strategy: 0,
+                members: [1, 2, 3]
             }, 
             3: {
                 title: 'Olympics Web App',
                 description: null,
                 project_owner_id: 3,
                 initial_velocity: 10,
-                velocity_strategy: 0 
+                velocity_strategy: 0,
+                members: [4, 7, 9]
             }
         },
         stories: {
@@ -36,8 +42,10 @@
                 story_requester_id: 5,
                 story_owner_id: 4,
                 project_id: 12,
-                story_state: 0,
-                description: 'A user should be able to start and stop a stopwatch'
+                story_state: started,
+                description: 'A user should be able to start and stop a stopwatch',
+                labels: [4, 6, 22],
+                followers: [5, 10, 30]
             },
             8: {
                 id: 8,
@@ -47,8 +55,10 @@
                 story_requester_id: 2,
                 story_owner_id: 4,
                 project_id: 12,
-                story_state: 0,
-                description: 'Background image has broken url'
+                story_state: unstared,
+                description: 'Background image has broken url',
+                labels: [4, 13, 16],
+                followers: [5, 10, 30]
             }
         },
         labels: {
@@ -70,47 +80,6 @@
             6: {
                 id: 6,
                 name: 'mvp1'
-            }
-        },
-        users_projects: {
-            1: {
-                id: 1,
-                member_id: 1,
-                project_id: 3
-            }, 
-            3: {
-                id: 3,
-                member_id: 12,
-                project_id: 1
-            }
-        },
-        stories_users: {
-            2: {
-                id: 2,
-                follower_id: 1,
-                story_id: 7
-            },
-            3: { 
-                id: 3,
-                follower_id: 12,
-                story_id: 7
-            }
-        },
-        stories_labels {
-            12: {
-                id: 12,
-                label_id: 5,
-                story_id: 7
-            },
-            13: {
-                id: 13,
-                label_id: 6,
-                story_id: 7
-            },
-            14: {
-                id: 13,
-                label_id: 1,
-                story_id: 8
             }
         }
     }
