@@ -13,16 +13,13 @@
 |`created_at`      | datetime   | not null, primary key     |
 |`updated_at`      | datetime   | not null, primary key     |
 
-### validations
-+ `username, uniqueness: true`
-+ `email, uniqueness: true`
-+ `session_token, uniqueness: true`
-
 ### associations
-+ `has_many :projects`
++ `has_many :projects_owned`
 + `has_many :stories_requested`
-+ `has_many :stories_followed`
 + `has_many :stories_owned`
++ `has_many :stories_followed`
++ `has_many :followed_stories` through `stories_followed`
+
 
 
 ## `projects`
@@ -36,6 +33,12 @@
 |`velocity_strategy`| integer    | not null                  |
 |`created_at`       | datetime   | not null                  |
 |`updated_at`       | datetime   | not null                  |
+
+### associations
++ `belongs_to :project_owner`
+
++ `has_many :project_memberships`
++ `has_many :members` through `:project_memberhips`
 
 
 ## `stories`
@@ -60,6 +63,8 @@
 
 + `has_many :story_labels`
 + `has_many :labels` through `:story_labels`
++ `has_many :story_followers`
++ `has_many :followers` through `story_followers`
 
 ## `labels`
 |column name         |data type   |details                    |
@@ -78,6 +83,10 @@
 |`id`              | integer    | not null, primary key     |
 |`member_id`       | integer    | not null                  |
 |`project_id`      | integer    | not null                  |
+
+### associations
++ `belongs_to :member`
++ `belongs_to :project`
 
 ## `stories_users`
 |column name         |data type   |details                    |
