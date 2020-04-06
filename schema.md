@@ -49,7 +49,7 @@
 |`story_requester_id`| integer    | not null, indexed, unique |
 |`story_owner_id`    | integer    |                           |
 |`project_id`        | integer    | not null                  |
-|`story_state`       | integer    |                           |
+|`story_state`       | string     |                           |
 |`description`       | string     |                           |
 |`created_at`        | datetime   | not null                  |
 |`updated_at`        | datetime   | not null                  |
