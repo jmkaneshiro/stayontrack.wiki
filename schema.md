@@ -18,7 +18,6 @@
 + `has_many :stories_requested`
 + `has_many :stories_owned`
 + `has_many :stories_followed`
-+ `has_many :followed_stories` through `stories_followed`
 
 
 
@@ -36,7 +35,6 @@
 
 ### associations
 + `belongs_to :project_owner`
-
 + `has_many :project_memberships`
 + `has_many :members` through `:project_memberhips`
 
@@ -60,7 +58,6 @@
 + `belongs_to :project`
 + `belongs_to :story_owner`
 + `belongs_to :story_requester`
-
 + `has_many :story_labels`
 + `has_many :labels` through `:story_labels`
 + `has_many :story_followers`
@@ -95,6 +92,7 @@
 |`follower_id`       | integer    | not null                  |
 |`story_id`          | integer    | not null                  |
 
+### associations
 + `belongs_to :story`
 + `belongs_to :follower`
 
@@ -105,5 +103,6 @@
 |`label_id`          | integer    | not null                  |
 |`story_id`          | integer    | not null                  |
 
+### associations
 + `belongs_to :story`
 + `belongs_to :label`
