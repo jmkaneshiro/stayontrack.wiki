@@ -6,8 +6,7 @@
                 id: 12,
                 username: 'theflash',
                 email: 'theflash@mailinator.com',
-                firstname: 'usain',
-                lastname: 'bolt',
+                name: 'Usain Bolt'
                 projects_owned: [3, 11, 12],
                 stories_requested: [7, 10, 14],
                 stories_owned: [6, 7, 11],
